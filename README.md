@@ -38,6 +38,15 @@ Before you [report an issue](https://github.com/chylex/Userscripts/issues/new) (
 <table>
     <tbody>
         <tr>
+            <th width="110px" rowspan="1">Duolingo</th>
+            <td width="325px"><a href="#fix-non-linear-progress-bar">Fix Non-Linear Progress Bar</a></td>
+            <td>Script</td>
+        </tr>
+    </tbody>
+</table>
+<table>
+    <tbody>
+        <tr>
             <th width="110px" rowspan="1">OpenEye</th>
             <td width="325px"><a href="#load--filter-openeye-crashes">Load & Filter OpenEye Crashes</a></td>
             <td>Script</td>
@@ -128,6 +137,17 @@ Prevents websites from hijacking middle-clicks, right-clicks, and common keyboar
 #### Discord History Tracker
 Lets you locally save chat history in your servers, groups, and private conversations.  
 \[ [External link](https://dht.chylex.com) \]
+
+---
+### Duolingo
+
+#### Fix Non-Linear Progress Bar
+Fixes misleading progress bars to be roughly linear, instead of slowing down near the end of the lesson.  
+\[ [Automatically updated](https://github.com/chylex/Userscripts/raw/master/DuoLingo/FixNonLinearProgressBar.user.js) \]
+\-
+\[ [Manually updated](https://github.com/chylex/Userscripts/raw/7230a2e6144a0106108e119649bf782916e9cb1b/DuoLingo/FixNonLinearProgressBar.user.js) \]
+\-
+\[ [Source code](https://github.com/chylex/Userscripts/blob/master/DuoLingo/FixNonLinearProgressBar.user.js) \]
 
 ---
 ### OpenEye
