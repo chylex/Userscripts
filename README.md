@@ -145,7 +145,7 @@ Lets you locally save chat history in your servers, groups, and private conversa
 Fixes misleading progress bars to be roughly linear, instead of slowing down near the end of the lesson.  
 \[ [Automatically updated](https://github.com/chylex/Userscripts/raw/master/DuoLingo/FixNonLinearProgressBar.user.js) \]
 \-
-\[ [Manually updated](https://github.com/chylex/Userscripts/raw/7230a2e6144a0106108e119649bf782916e9cb1b/DuoLingo/FixNonLinearProgressBar.user.js) \]
+\[ [Manually updated](https://github.com/chylex/Userscripts/raw/86f5164967f9ea4c4618f0eddece64ae374f0427/DuoLingo/FixNonLinearProgressBar.user.js) \]
 \-
 \[ [Source code](https://github.com/chylex/Userscripts/blob/master/DuoLingo/FixNonLinearProgressBar.user.js) \]
 
