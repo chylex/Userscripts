@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         DuoLingo - Fix Non-Linear Progress Bar
 // @description  Fixes misleading progress bars to be roughly linear, instead of slowing down near the end of the lesson.
-// @version      1
+// @version      2
 // @license      MPL-2.0
 // @namespace    https://chylex.com
 // @homepageURL  https://github.com/chylex/Userscripts
@@ -61,7 +61,13 @@ function startProgressBarHook() {
 }
 
 function checkUrl() {
-	if (location.pathname.startsWith("/lesson") || location.pathname === "/practice-hub/unit-rewind" || location.pathname === "/practice-hub/target-practice" || location.pathname === "/mistakes-review") {
+	const path = location.pathname;
+	
+	if (path.includes("/legendary/")) {
+		return;
+	}
+	
+	if (path.startsWith("/lesson") || path === "/practice-hub/unit-rewind" || path === "/practice-hub/target-practice" || path === "/mistakes-review") {
 		startProgressBarHook();
 	}
 }
